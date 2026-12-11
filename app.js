@@ -353,7 +353,7 @@
     const tr = man.translations || {};
     $("#credits").innerHTML = `本文: ${man.ja_text === "full" ? `日本語 ${esc(tr.ja ? tr.ja.name : "口語訳")}、` : ""}英語 World English Bible（public domain）。
       グラフ描画: <a href="https://js.cytoscape.org/">Cytoscape.js</a>（MIT）。
-      人物の顔: レオナルド・ダ・ヴィンチ「最後の晩餐」、ミケランジェロ「アダムの創造」ほか、名画10点から（パブリックドメイン、<a href="images/faces/README.md">出典</a>）。対話の区切りと話者の判定はこのサイト独自のものです。`;
+      人物の顔: レオナルド・ダ・ヴィンチ「最後の晩餐」、ミケランジェロ「アダムの創造」ほか、名画11点から（パブリックドメイン、<a href="images/faces/README.md">出典</a>）。対話の区切りと話者の判定はこのサイト独自のものです。`;
 
     await refresh();
   }

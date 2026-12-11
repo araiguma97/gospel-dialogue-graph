@@ -40,6 +40,10 @@
     "woman_taken_in_adultery": {
       "ja": "レンブラント「姦淫の女」（1644年）",
       "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Woman_taken_in_Adultery_(1644).jpg"
+    },
+    "annunciation_leonardo": {
+      "ja": "レオナルド・ダ・ヴィンチ「受胎告知」（1472–1476年頃）",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg"
     }
   },
   "portraits": {
@@ -63,6 +67,7 @@
     "steward_cana":       { "file": "images/faces/steward_cana.jpg",       "work": "wedding_at_cana",         "figure_ja": "料理がしら", "note_ja": "中央右に立ち、杯のぶどう酒を確かめる白と緑の衣の男とする見方による。左手前の緑の衣の男を家の執事とする解説もある" },
     "bridegroom_cana":    { "file": "images/faces/bridegroom_cana.jpg",    "work": "wedding_at_cana",         "figure_ja": "花婿", "note_ja": "食卓の左端に座る男を花婿とする一般的な解説による。花嫁に耳打ちする男とする見方もある" },
     "samaritan_woman":    { "file": "images/faces/samaritan_woman.jpg",    "work": "woman_at_the_well",       "figure_ja": "サマリアの女" },
-    "adulterous_woman":   { "file": "images/faces/adulterous_woman.jpg",   "work": "woman_taken_in_adultery", "figure_ja": "姦淫の女", "note_ja": "中央でひざまずく白い衣の女性" }
+    "adulterous_woman":   { "file": "images/faces/adulterous_woman.jpg",   "work": "woman_taken_in_adultery", "figure_ja": "姦淫の女", "note_ja": "中央でひざまずく白い衣の女性" },
+    "mary_mother":        { "file": "images/faces/mary_mother.jpg",        "work": "annunciation_leonardo",   "figure_ja": "マリア" }
   }
 }

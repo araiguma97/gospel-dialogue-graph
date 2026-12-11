@@ -14,6 +14,7 @@
 | カナの婚礼（1562–1563年、パリ、ルーヴル美術館） | パオロ・ヴェロネーゼ（1528–1588） | https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Musée_du_Louvre_Peintures_INV_142_;_MR_384.jpg （10,068 × 6,742 px、撮影者 Shonagon によりパブリックドメインで公開） | パブリックドメイン |
 | 井戸端の女（デンマーク、フレデリクスボー城） | カール・ブロッホ（1834–1890） | https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_Woman_at_the_Well.jpg （1,000 × 1,400 px） | パブリックドメイン（PD-Art） |
 | 姦淫の女（1644年、ロンドン、ナショナル・ギャラリー） | レンブラント・ファン・レイン（1606–1669） | https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Woman_taken_in_Adultery_(1644).jpg （5,087 × 6,556 px） | パブリックドメイン（PD-Art） |
+| 受胎告知（1472–1476年頃、フィレンツェ、ウフィツィ美術館） | レオナルド・ダ・ヴィンチ（1452–1519） | https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_-_Annunciazione_-_Google_Art_Project.jpg （4,057 × 1,840 px、Google Arts & Culture による複製） | パブリックドメイン（PD-Art） |
 
 ## どの人物をどの顔にしたか
 
@@ -42,6 +43,7 @@
 | bridegroom_cana.jpg | 花婿 | 食卓の左端に座る男（ヴェロネーゼ）。花婿とする一般的な解説による。花嫁に耳打ちする男を花婿とする見方もある |
 | samaritan_woman.jpg | サマリヤの女 | 井戸端の女（ブロッホ） |
 | adulterous_woman.jpg | 姦淫の女 | 中央でひざまずく白い衣の女性（レンブラント） |
+| mary_mother.jpg | イエスの母 | 右側に座るマリア（レオナルド「受胎告知」） |
 
 それ以外の人物や集団は、これまでどおり色の円で表示します。
 
