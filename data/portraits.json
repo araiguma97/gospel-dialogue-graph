@@ -53,7 +53,7 @@
     "philip":             { "file": "images/faces/philip.jpg",             "work": "last_supper",             "figure_ja": "フィリポ（ピリポ）" },
     "thomas":             { "file": "images/faces/thomas.jpg",             "work": "last_supper",             "figure_ja": "トマス" },
     "judas_iscariot":     { "file": "images/faces/judas_iscariot.jpg",     "work": "last_supper",             "figure_ja": "イスカリオテのユダ" },
-    "beloved_disciple":   { "file": "images/faces/beloved_disciple.jpg",   "work": "last_supper",             "figure_ja": "ヨハネ", "note_ja": "愛弟子を使徒ヨハネとする伝統による" },
+    "beloved_disciple":   { "file": "images/faces/beloved_disciple.jpg",   "work": "last_supper",             "figure_ja": "ヨハネ", "note_ja": "愛弟子をゼベダイの子ヨハネとする伝統による" },
     "nathanael":          { "file": "images/faces/nathanael.jpg",          "work": "last_supper",             "figure_ja": "バルトロマイ", "note_ja": "ナタナエルをバルトロマイとする伝統による" },
     "judas_not_iscariot": { "file": "images/faces/judas_not_iscariot.jpg", "work": "last_supper",             "figure_ja": "タダイ（ユダ）", "note_ja": "イスカリオテでない方のユダをタダイとする伝統による" },
     "god_father":         { "file": "images/faces/god_father.jpg",         "work": "creation_of_adam",        "figure_ja": "父なる神" },

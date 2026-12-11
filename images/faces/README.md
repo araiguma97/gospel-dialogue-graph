@@ -28,7 +28,7 @@
 | philip.jpg | ピリポ | フィリポ |
 | thomas.jpg | トマス | トマス |
 | judas_iscariot.jpg | イスカリオテのユダ | ユダ |
-| beloved_disciple.jpg | イエスの愛しておられた弟子 | ヨハネ（愛弟子を使徒ヨハネとする伝統による） |
+| beloved_disciple.jpg | ヨハネ（イエスの愛しておられた弟子） | ヨハネ（愛弟子をゼベダイの子ヨハネとする伝統による） |
 | nathanael.jpg | ナタナエル | バルトロマイ（ナタナエルをバルトロマイとする伝統による） |
 | judas_not_iscariot.jpg | イスカリオテでない方のユダ | タダイ（ヤコブの子ユダ＝タダイとする伝統による） |
 | god_father.jpg | 父なる神 | 神（アダムの創造） |
