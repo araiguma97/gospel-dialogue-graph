@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>福音書の対話グラフ</title>
+<meta name="claude:search" content="福音書に記されたイエスと人々の対話を、人物を円、対話を線で結んだネットワーク図で見るページ。円や線をクリックすると、その人物の登場場面や二者のやりとりを聖書本文（日本語・英語）つきで読める。">
+<meta name="color-scheme" content="light">
+<meta name="description" content="福音書に記されたイエスと人々の対話を、人物のつながりとして見るグラフ">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <h1>福音書の対話グラフ</h1>
+  <div class="controls">
+    <fieldset id="books" class="group"><legend>書</legend></fieldset>
+    <fieldset class="group"><legend>表示</legend>
+      <label><input type="radio" name="view" value="jesus" checked> イエスとの対話</label>
+      <label><input type="radio" name="view" value="all"> すべての対話</label>
+    </fieldset>
+    <fieldset class="group" id="langs"><legend>本文</legend>
+      <label><input type="radio" name="lang" value="ja" checked> 日本語</label>
+      <label><input type="radio" name="lang" value="en"> English</label>
+      <label><input type="radio" name="lang" value="both"> 両方</label>
+    </fieldset>
+    <input id="search" type="search" placeholder="人物を探す" list="person-list" aria-label="人物を探す">
+    <datalist id="person-list"></datalist>
+  </div>
+</header>
+<main>
+  <section id="graph-wrap">
+    <div id="graph" aria-label="対話グラフ"></div>
+    <div class="legend">
+      <span><i class="dot individual"></i>個人</span>
+      <span><i class="dot group"></i>集団</span>
+      <span><i class="dot divine"></i>神</span>
+      <label class="hint"><input type="checkbox" id="drift"> ふわふわ動かす</label>
+      <span class="hint">円の大きさ＝発話の数、線の太さ＝やりとりの数</span>
+    </div>
+  </section>
+  <aside id="panel" tabindex="-1"></aside>
+</main>
+<footer class="foot" id="credits"></footer>
+<script src="vendor/cytoscape.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
