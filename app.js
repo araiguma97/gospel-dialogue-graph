@@ -147,7 +147,7 @@
   // レイアウト後の位置を基点に、各ノードを小さな楕円軌道でゆっくり揺らす。
   // ドラッグ中のノードは止め、離した位置を新しい基点にする。OS の「視差効果を減らす」設定では止める。
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let driftOn = !reduceMotion.matches;
+  const driftOn = !reduceMotion.matches;
   function startDrift() {
     const cy = S.cy; if (!cy) return;
     const base = new Map();
@@ -320,8 +320,6 @@
       refresh();
     });
     document.querySelectorAll('input[name="view"]').forEach((i) => i.addEventListener("change", () => { S.view = i.value; drawGraph(); route(); }));
-    const dr = $("#drift"); dr.checked = driftOn;
-    dr.addEventListener("change", () => (driftOn = dr.checked));
     document.querySelectorAll('input[name="lang"]').forEach((i) => i.addEventListener("change", () => { S.lang = i.value; route(); }));
 
     const dl = $("#person-list");
