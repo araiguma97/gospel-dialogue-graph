@@ -8,18 +8,61 @@
     "creation_of_adam": {
       "ja": "ミケランジェロ「アダムの創造」（1511年頃）",
       "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+    },
+    "john_baptist_leonardo": {
+      "ja": "レオナルド・ダ・ヴィンチ「洗礼者聖ヨハネ」（1513–1514年頃）",
+      "source": "https://commons.wikimedia.org/wiki/File:Saint_Jean-Baptiste,_by_Leonardo_da_Vinci,_from_C2RMF.jpg"
+    },
+    "martha_and_mary": {
+      "ja": "フェルメール「マルタとマリアの家のキリスト」（1654–1655年頃）",
+      "source": "https://commons.wikimedia.org/wiki/File:Johannes_(Jan)_Vermeer_-_Christ_in_the_House_of_Martha_and_Mary_-_Google_Art_Project.jpg"
+    },
+    "christ_before_pilate": {
+      "ja": "ムンカーチ・ミハーイ「ピラトの前のキリスト」（1881年）",
+      "source": "https://commons.wikimedia.org/wiki/File:Munkacsy_Mihaly_Christ_before_Pilate.jpg"
+    },
+    "penitent_magdalene": {
+      "ja": "ティツィアーノ「悔悛するマグダラのマリア」（1533年頃）",
+      "source": "https://commons.wikimedia.org/wiki/File:Titian_-_Penitent_Magdalene_(Galleria_Palatina).jpg"
+    },
+    "raising_of_lazarus": {
+      "ja": "カラヴァッジョ「ラザロの復活」（1609年頃）",
+      "source": "https://commons.wikimedia.org/wiki/File:The_Raising_of_Lazarus-Caravaggio_(c._1609).jpg"
+    },
+    "wedding_at_cana": {
+      "ja": "ヴェロネーゼ「カナの婚礼」（1562–1563年）",
+      "source": "https://commons.wikimedia.org/wiki/File:Les_Noces_de_Cana_-_Paolo_Veronese_-_Mus%C3%A9e_du_Louvre_Peintures_INV_142_;_MR_384.jpg"
+    },
+    "woman_at_the_well": {
+      "ja": "カール・ブロッホ「井戸端の女」",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_Heinrich_Bloch_-_Woman_at_the_Well.jpg"
+    },
+    "woman_taken_in_adultery": {
+      "ja": "レンブラント「姦淫の女」（1644年）",
+      "source": "https://commons.wikimedia.org/wiki/File:Rembrandt_-_The_Woman_taken_in_Adultery_(1644).jpg"
     }
   },
   "portraits": {
-    "jesus":              { "file": "images/faces/jesus.jpg",              "work": "last_supper",      "figure_ja": "イエス" },
-    "peter":              { "file": "images/faces/peter.jpg",              "work": "last_supper",      "figure_ja": "ペテロ" },
-    "andrew":             { "file": "images/faces/andrew.jpg",             "work": "last_supper",      "figure_ja": "アンデレ" },
-    "philip":             { "file": "images/faces/philip.jpg",             "work": "last_supper",      "figure_ja": "フィリポ（ピリポ）" },
-    "thomas":             { "file": "images/faces/thomas.jpg",             "work": "last_supper",      "figure_ja": "トマス" },
-    "judas_iscariot":     { "file": "images/faces/judas_iscariot.jpg",     "work": "last_supper",      "figure_ja": "イスカリオテのユダ" },
-    "beloved_disciple":   { "file": "images/faces/beloved_disciple.jpg",   "work": "last_supper",      "figure_ja": "ヨハネ", "note_ja": "愛弟子を使徒ヨハネとする伝統による" },
-    "nathanael":          { "file": "images/faces/nathanael.jpg",          "work": "last_supper",      "figure_ja": "バルトロマイ", "note_ja": "ナタナエルをバルトロマイとする伝統による" },
-    "judas_not_iscariot": { "file": "images/faces/judas_not_iscariot.jpg", "work": "last_supper",      "figure_ja": "タダイ（ユダ）", "note_ja": "イスカリオテでない方のユダをタダイとする伝統による" },
-    "god_father":         { "file": "images/faces/god_father.jpg",         "work": "creation_of_adam", "figure_ja": "父なる神" }
+    "jesus":              { "file": "images/faces/jesus.jpg",              "work": "last_supper",             "figure_ja": "イエス" },
+    "peter":              { "file": "images/faces/peter.jpg",              "work": "last_supper",             "figure_ja": "ペテロ" },
+    "andrew":             { "file": "images/faces/andrew.jpg",             "work": "last_supper",             "figure_ja": "アンデレ" },
+    "philip":             { "file": "images/faces/philip.jpg",             "work": "last_supper",             "figure_ja": "フィリポ（ピリポ）" },
+    "thomas":             { "file": "images/faces/thomas.jpg",             "work": "last_supper",             "figure_ja": "トマス" },
+    "judas_iscariot":     { "file": "images/faces/judas_iscariot.jpg",     "work": "last_supper",             "figure_ja": "イスカリオテのユダ" },
+    "beloved_disciple":   { "file": "images/faces/beloved_disciple.jpg",   "work": "last_supper",             "figure_ja": "ヨハネ", "note_ja": "愛弟子を使徒ヨハネとする伝統による" },
+    "nathanael":          { "file": "images/faces/nathanael.jpg",          "work": "last_supper",             "figure_ja": "バルトロマイ", "note_ja": "ナタナエルをバルトロマイとする伝統による" },
+    "judas_not_iscariot": { "file": "images/faces/judas_not_iscariot.jpg", "work": "last_supper",             "figure_ja": "タダイ（ユダ）", "note_ja": "イスカリオテでない方のユダをタダイとする伝統による" },
+    "god_father":         { "file": "images/faces/god_father.jpg",         "work": "creation_of_adam",        "figure_ja": "父なる神" },
+    "john_baptist":       { "file": "images/faces/john_baptist.jpg",       "work": "john_baptist_leonardo",   "figure_ja": "洗礼者ヨハネ" },
+    "martha":             { "file": "images/faces/martha.jpg",             "work": "martha_and_mary",         "figure_ja": "マルタ", "note_ja": "パンのかごを持って立つ女性" },
+    "mary_of_bethany":    { "file": "images/faces/mary_of_bethany.jpg",    "work": "martha_and_mary",         "figure_ja": "マリア", "note_ja": "イエスの足もとに座る女性" },
+    "pilate":             { "file": "images/faces/pilate.jpg",             "work": "christ_before_pilate",    "figure_ja": "ピラト", "note_ja": "右手の高い席に座る白い衣の男" },
+    "caiaphas":           { "file": "images/faces/caiaphas.jpg",           "work": "christ_before_pilate",    "figure_ja": "大祭司カヤパ", "note_ja": "中央の段に立ち、腕を伸ばしてイエスを訴える白ひげの祭司をカヤパとする解説による" },
+    "mary_magdalene":     { "file": "images/faces/mary_magdalene.jpg",     "work": "penitent_magdalene",      "figure_ja": "マグダラのマリア", "note_ja": "ティツィアーノが何度も描いた同じ主題のうち、フィレンツェのパラティーナ美術館の版" },
+    "lazarus":            { "file": "images/faces/lazarus.jpg",            "work": "raising_of_lazarus",      "figure_ja": "ラザロ" },
+    "steward_cana":       { "file": "images/faces/steward_cana.jpg",       "work": "wedding_at_cana",         "figure_ja": "料理がしら", "note_ja": "中央右に立ち、杯のぶどう酒を確かめる白と緑の衣の男とする見方による。左手前の緑の衣の男を家の執事とする解説もある" },
+    "bridegroom_cana":    { "file": "images/faces/bridegroom_cana.jpg",    "work": "wedding_at_cana",         "figure_ja": "花婿", "note_ja": "食卓の左端に座る男を花婿とする一般的な解説による。花嫁に耳打ちする男とする見方もある" },
+    "samaritan_woman":    { "file": "images/faces/samaritan_woman.jpg",    "work": "woman_at_the_well",       "figure_ja": "サマリアの女" },
+    "adulterous_woman":   { "file": "images/faces/adulterous_woman.jpg",   "work": "woman_taken_in_adultery", "figure_ja": "姦淫の女", "note_ja": "中央でひざまずく白い衣の女性" }
   }
 }
