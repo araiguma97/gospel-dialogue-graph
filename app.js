@@ -1,5 +1,5 @@
 /* 福音書の対話グラフ
- * データ: data/books.json（書の一覧）, persons.json, places.json, data/<book>.json（場面・発話・本文）
+ * データ: data/books.json（書の一覧）, persons.json, places.json, portraits.json（顔画像）, data/<book>.json（場面・発話・本文）
  * 書を足すときは build_site.py の BOOKS とデータを足すだけで、この画面は変えなくてよい。
  */
 (() => {
@@ -13,7 +13,7 @@
   const JESUS = "jesus";
 
   const S = {
-    manifest: null, persons: {}, places: {}, books: {}, // books[id] = {scenes, verses, idx}
+    manifest: null, persons: {}, places: {}, portraits: {}, works: {}, books: {}, // books[id] = {scenes, verses, idx}
     selected: new Set(), view: "jesus", lang: "ja",
     scenes: [], sceneById: {}, edges: new Map(), stats: {}, cy: null,
   };
@@ -91,9 +91,10 @@
     edges.forEach((e) => { ids.add(e.a); ids.add(e.b); });
     const nodes = [...ids].filter((id) => S.stats[id]).map((id) => {
       const p = S.persons[id] || { ja: id, type: "individual" }, s = S.stats[id];
-      const w = s.spoke + s.heard;
+      const w = s.spoke + s.heard, img = S.portraits[id] && S.portraits[id].file;
+      const size = id === JESUS ? 70 : 18 + Math.sqrt(w) * 5;
       return { data: { id, label: p.ja, type: id === JESUS ? "jesus" : p.type, w,
-        size: id === JESUS ? 70 : 18 + Math.sqrt(w) * 5,
+        size: img ? Math.max(size, 34) : size, ...(img ? { img } : {}),
         jcount: (S.edges.get(pairKey(id, JESUS)) || { count: 0 }).count } };
     });
     const els = edges.map((e) => ({ data: { id: e.key, source: e.a, target: e.b, count: e.count,
@@ -128,6 +129,12 @@
         { selector: "node[type='divine']", style: { "background-color": col("--divine") } },
         { selector: "node[type='jesus']", style: { "background-color": col("--jesus"), "font-size": 16,
           "font-weight": 700, "text-valign": "center", color: "#fff", "text-outline-width": 0 } },
+        // 顔画像のある人物: 円に画像を敷き、縁取りの色で個人・神・イエスの区別を残す
+        { selector: "node[img]", style: { "background-image": "data(img)", "background-fit": "cover",
+          "background-clip": "node", "border-width": 3, "border-color": col("--individual") } },
+        { selector: "node[img][type='divine']", style: { "border-color": col("--divine") } },
+        { selector: "node[img][type='jesus']", style: { "border-color": col("--jesus"), "border-width": 4,
+          "text-valign": "bottom", color: "#2b2620", "text-outline-width": 2 } },
         { selector: "edge", style: { width: "data(width)", "line-color": "#c9bfb0", "curve-style": "haystack",
           opacity: 0.75 } },
         { selector: ".faded", style: { opacity: 0.12 } },
@@ -218,6 +225,12 @@
     highlight([], []);
   }
 
+  function portraitNote(id) {
+    const pt = S.portraits[id]; if (!pt) return "";
+    const wk = S.works[pt.work] || {};
+    return `<p class="note">円の顔: ${esc(wk.ja || "")}の${esc(pt.figure_ja)}${pt.note_ja ? `（${esc(pt.note_ja)}）` : ""}</p>`;
+  }
+
   function showPerson(id) {
     const p = S.persons[id]; const s = S.stats[id];
     if (!p || !s) return showWelcome();
@@ -226,7 +239,7 @@
     const scenes = S.scenes.filter((sc) => s.scenes.has(sc.id));
     panel().innerHTML = `<button class="link back" data-go="">← 最初の画面</button>
       <h2>${esc(p.ja)}</h2><div class="sub">${esc(p.en)} ・ ${TYPE_LABEL[p.type] || ""} ・ 話した回数 ${s.spoke} ・ 話しかけられた回数 ${s.heard}</div>
-      ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}
+      ${p.note ? `<p class="note">${esc(p.note)}</p>` : ""}${portraitNote(id)}
       <h3>対話の相手</h3><div class="chips">${partners.map((e) =>
         `<button class="chip" data-go="e=${e.key}">${esc(pname(e.a === id ? e.b : e.a))}<b>${e.count}</b></button>`).join("") || '<span class="sub">なし</span>'}</div>
       <h3>登場する場面（${scenes.length}）</h3>${scenes.map((sc) => sceneCard(sc)).join("")}`;
@@ -292,10 +305,12 @@
   async function refresh() { rebuild(); drawGraph(); route(); }
 
   async function init() {
-    const [man, per, pla] = await Promise.all([getJSON("data/books.json"), getJSON("data/persons.json"), getJSON("data/places.json")]);
+    const [man, per, pla, por] = await Promise.all([getJSON("data/books.json"), getJSON("data/persons.json"), getJSON("data/places.json"),
+      getJSON("data/portraits.json").catch(() => ({ portraits: {}, works: {} }))]);
     S.manifest = man;
     per.persons.forEach((p) => (S.persons[p.id] = p));
     pla.places.forEach((p) => (S.places[p.id] = p));
+    S.portraits = por.portraits || {}; S.works = por.works || {};
 
     const box = $("#books");
     for (const b of man.books) {
@@ -337,7 +352,8 @@
 
     const tr = man.translations || {};
     $("#credits").innerHTML = `本文: ${man.ja_text === "full" ? `日本語 ${esc(tr.ja ? tr.ja.name : "口語訳")}、` : ""}英語 World English Bible（public domain）。
-      グラフ描画: <a href="https://js.cytoscape.org/">Cytoscape.js</a>（MIT）。対話の区切りと話者の判定はこのサイト独自のものです。`;
+      グラフ描画: <a href="https://js.cytoscape.org/">Cytoscape.js</a>（MIT）。
+      人物の顔: レオナルド・ダ・ヴィンチ「最後の晩餐」、ミケランジェロ「アダムの創造」（パブリックドメイン、<a href="images/faces/README.md">出典</a>）。対話の区切りと話者の判定はこのサイト独自のものです。`;
 
     await refresh();
   }
