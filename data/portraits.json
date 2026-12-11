@@ -1,0 +1,25 @@
+{
+  "note": "ノードに表示する顔画像。画像は images/faces/ にあり、出典は images/faces/README.md に記載。",
+  "works": {
+    "last_supper": {
+      "ja": "レオナルド・ダ・ヴィンチ「最後の晩餐」（1495–1498年）",
+      "source": "https://commons.wikimedia.org/wiki/File:Leonardo_da_Vinci_(1452-1519)_-_The_Last_Supper_(1495-1498).jpg"
+    },
+    "creation_of_adam": {
+      "ja": "ミケランジェロ「アダムの創造」（1511年頃）",
+      "source": "https://commons.wikimedia.org/wiki/File:Michelangelo_-_Creation_of_Adam_(cropped).jpg"
+    }
+  },
+  "portraits": {
+    "jesus":              { "file": "images/faces/jesus.jpg",              "work": "last_supper",      "figure_ja": "イエス" },
+    "peter":              { "file": "images/faces/peter.jpg",              "work": "last_supper",      "figure_ja": "ペテロ" },
+    "andrew":             { "file": "images/faces/andrew.jpg",             "work": "last_supper",      "figure_ja": "アンデレ" },
+    "philip":             { "file": "images/faces/philip.jpg",             "work": "last_supper",      "figure_ja": "フィリポ（ピリポ）" },
+    "thomas":             { "file": "images/faces/thomas.jpg",             "work": "last_supper",      "figure_ja": "トマス" },
+    "judas_iscariot":     { "file": "images/faces/judas_iscariot.jpg",     "work": "last_supper",      "figure_ja": "イスカリオテのユダ" },
+    "beloved_disciple":   { "file": "images/faces/beloved_disciple.jpg",   "work": "last_supper",      "figure_ja": "ヨハネ", "note_ja": "愛弟子を使徒ヨハネとする伝統による" },
+    "nathanael":          { "file": "images/faces/nathanael.jpg",          "work": "last_supper",      "figure_ja": "バルトロマイ", "note_ja": "ナタナエルをバルトロマイとする伝統による" },
+    "judas_not_iscariot": { "file": "images/faces/judas_not_iscariot.jpg", "work": "last_supper",      "figure_ja": "タダイ（ユダ）", "note_ja": "イスカリオテでない方のユダをタダイとする伝統による" },
+    "god_father":         { "file": "images/faces/god_father.jpg",         "work": "creation_of_adam", "figure_ja": "父なる神" }
+  }
+}
